@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+*.local
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+!*.env.example
+!deploy/.env.prod.example
+*.pem
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Data / artifacts
+*.pdf
+!tests/**/fixtures/*.pdf
+cockroach-data/
+.langgraph_api/
+
+# Internal submission prep — kept local, never pushed (judges shouldn't see strategy notes)
+docs/SUBMISSION.md
+docs/VIDEO.md
+docs/DEVPOST.md
+
+# CockroachDB Cloud cluster CA cert (downloaded per-host, not committed)
+deploy/*.crt
